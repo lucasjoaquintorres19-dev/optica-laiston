@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Óptica Laiston: salud visual, anteojos y atención personalizada en Salta desde 1988.">
+    <title>Óptica Laiston | Un mundo para ver</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="encabezado-sitio">
+        <a class="marca" href="#inicio" aria-label="Óptica Laiston, inicio">
+            <span class="simbolo-marca" aria-hidden="true">L</span>
+            <span>óptica <strong>laiston</strong></span>
+        </a>
+        <button class="boton-menu" id="boton-menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion-principal">
+            <span></span><span></span><span></span>
+        
+        </button>
+        <nav class="navegacion-principal" id="navegacion-principal" aria-label="Navegación principal">
+            <a href="#especialidades">Especialidades</a>
+            <a href="#catalogo">Anteojos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <button class="boton-carrito" id="abrir-carrito" type="button" aria-label="Abrir carrito">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="20" r="1"></circle>
+                <circle cx="19" cy="20" r="1"></circle>
+                <path d="M2 3h2l3 12h12l3-8H5"></path>
+            </svg>
+            <span class="cantidad-carrito" id="cantidad-carrito">0</span>
+        </button>
+    </header>
+
+    <main>
+        <section class="portada" id="inicio">
+            <div class="texto-portada">
+                <p class="texto-guia"><span></span> Salud visual desde 1988</p>
+                <h1>Un mundo<br>para <em>ver mejor.</em></h1>
+                <p class="descripcion-portada">Acompañamos tu mirada con atención cercana, profesionales expertos y una selección de anteojos para todos los días.</p>
+                <a class="boton boton-oscuro" href="#catalogo">Encontrá tus anteojos <span aria-hidden="true">↗</span></a>
+                <div class="nota-portada"><span class="estrellas-nota" aria-hidden="true">★★★★★</span><span>Atención personalizada en Salta</span></div>
+            </div>
+            <div class="imagen-destacada">
+                <div class="foto-destacada"></div>
+                <div class="sello-portada"><span>Miramos<br>por vos</span><span aria-hidden="true">✳</span></div>
+                <div class="pie-imagen-portada">Diseño que se siente.<br>Calidad que se ve.</div>
+            </div>
+        </section>
+
+        <section class="franja-beneficios" aria-label="Nuestros diferenciales">
+            <div><span class="icono-beneficio" aria-hidden="true">✳</span><span><strong>Desde 1988</strong><small>Experiencia y confianza</small></span></div>
+            <div><span class="icono-beneficio" aria-hidden="true">◎</span><span><strong>Atención experta</strong><small>Un equipo que te escucha</small></span></div>
+            <div><span class="icono-beneficio" aria-hidden="true">⌖</span><span><strong>Estamos en Salta</strong><small>Dos sucursales para vos</small></span></div>
+        </section>
+
+        <section class="seccion-especialidades contenedor-seccion" id="especialidades">
+            <div class="encabezado-seccion">
+                <div><p class="texto-guia">Cuidamos tu mirada</p><h2>Todo lo que tus ojos<br><em>necesitan.</em></h2></div>
+                <p>Un equipo especializado y soluciones para acompañarte en cada etapa de tu salud visual.</p>
+            </div>
+            <div class="grilla-especialidades">
+                <article class="tarjeta-especialidad especialidad-verde"><span class="numero-tarjeta">01 / VISIÓN</span><span class="simbolo-especialidad" aria-hidden="true">◉</span><h3>Anteojería</h3><p>Anteojos pensados para corregir tu visión y acompañar tu estilo.</p></article>
+                <article class="tarjeta-especialidad especialidad-lila"><span class="numero-tarjeta">02 / CONTACTO</span><span class="simbolo-especialidad" aria-hidden="true">◌</span><h3>Contactología</h3><p>Asesoramiento y adaptación de lentes de contacto para vos.</p></article>
+                <article class="tarjeta-especialidad especialidad-amarilla"><span class="numero-tarjeta">03 / ACOMPAÑAMIENTO</span><span class="simbolo-especialidad" aria-hidden="true">✳</span><h3>Baja visión</h3><p>Alternativas y acompañamiento para mejorar tu autonomía visual.</p></article>
+                <article class="tarjeta-especialidad especialidad-durazno"><span class="numero-tarjeta">04 / ESPECIALIDAD</span><span class="simbolo-especialidad" aria-hidden="true">◍</span><h3>Prótesis oculares</h3><p>Atención especializada, con cuidado y dedicación en cada caso.</p></article>
+            </div>
+        </section>
+
+        <section class="catalogo contenedor-seccion" id="catalogo">
+            <div class="encabezado-seccion encabezado-catalogo">
+                <div><p class="texto-guia">Encontrá tu próximo favorito</p><h2>Elegí tu <em>mirada.</em></h2></div>
+                <p>Una pequeña selección para inspirarte.<br>Encontrá el modelo ideal en nuestras sucursales.</p>
+            </div>
+            <p class="nota-precios">Precios de ejemplo para esta demo; consultá disponibilidad y precio en el local.</p>
+            <div class="grilla-productos">
+                <article class="tarjeta-producto">
+                    <div class="imagen-producto imagen-producto-uno"><button class="boton-imagen-producto" type="button" data-ver-producto="vulk-kirt-lg-blue" aria-controls="modal-detalles-producto" aria-haspopup="dialog" aria-label="Ver detalles de VULK KIRT LG BLUE"><img src="img/lentes1.jpg" alt="" loading="lazy"></button><span class="etiqueta-producto">Clásico</span></div>
+                    <div class="datos-producto"><div><h3>VULK KIRT LG BLUE</h3><p>Modelo de la marca Vulk.</p></div><strong>$ 89.900</strong></div>
+                    <button class="boton-ver-detalles" type="button" data-ver-producto="vulk-kirt-lg-blue" aria-controls="modal-detalles-producto" aria-haspopup="dialog">Ver detalles</button>
+                    <button class="boton-agregar" type="button" data-add="vulk-kirt-lg-blue">Comprar <span aria-hidden="true">↗</span></button>
+                </article>
+                <article class="tarjeta-producto">
+                    <div class="imagen-producto imagen-producto-dos"><button class="boton-imagen-producto" type="button" data-ver-producto="rusty-uana-sil-bkc-s10" aria-controls="modal-detalles-producto" aria-haspopup="dialog" aria-label="Ver detalles de RUSTY UANA SIL.BKC/S10"><img src="img/lentes2.jpg" alt="" loading="lazy"></button><span class="etiqueta-producto">Liviano</span></div>
+                    <div class="datos-producto"><div><h3>RUSTY UANA SIL.BKC/S10</h3><p>Anteojo de sol con lentes polarizadas.</p></div><strong>$ 74.500</strong></div>
+                    <button class="boton-ver-detalles" type="button" data-ver-producto="rusty-uana-sil-bkc-s10" aria-controls="modal-detalles-producto" aria-haspopup="dialog">Ver detalles</button>
+                    <button class="boton-agregar" type="button" data-add="rusty-uana-sil-bkc-s10">Comprar <span aria-hidden="true">↗</span></button>
+                </article>
+                <article class="tarjeta-producto">
+                    <div class="imagen-producto imagen-producto-tres"><button class="boton-imagen-producto" type="button" data-ver-producto="blue-blocker-rojo" aria-controls="modal-detalles-producto" aria-haspopup="dialog" aria-label="Ver detalles de Blue Blocker Rojo 550 nm"><img src="img/lentes3.jpg" alt="" loading="lazy"></button><span class="etiqueta-producto">Nuevo</span></div>
+                    <div class="datos-producto"><div><h3>Blue Blocker Rojo 550 nm</h3><p>Filtro rojo para pantallas y sesiones de gaming.</p></div><strong>$ 96.000</strong></div>
+                    <button class="boton-ver-detalles" type="button" data-ver-producto="blue-blocker-rojo" aria-controls="modal-detalles-producto" aria-haspopup="dialog">Ver detalles</button>
+                    <button class="boton-agregar" type="button" data-add="blue-blocker-rojo">Comprar <span aria-hidden="true">↗</span></button>
+                </article>
+            </div>
+        </section>
+
+        <section class="seccion-formulario-contacto contenedor-seccion" id="contacto">
+            <div class="texto-formulario-contacto">
+                <p class="texto-guia">Estamos para ayudarte</p>
+                <h2>¿Hablamos de<br><em>tu mirada?</em></h2>
+                <p>Dejanos tu consulta o pedinos un turno. Te responderemos por WhatsApp para coordinar.</p>
+                <p class="nota-formulario-contacto">Al enviar, se abrirá WhatsApp con tu mensaje listo para revisar y enviar.</p>
+            </div>
+            <form class="formulario-contacto" id="formulario-contacto">
+                <div class="campo-formulario">
+                    <label for="nombre-contacto">Nombre y apellido</label>
+                    <input id="nombre-contacto" name="name" type="text" autocomplete="name" required>
+                </div>
+                <div class="campo-formulario">
+                    <label for="telefono-contacto">Teléfono</label>
+                    <input id="telefono-contacto" name="phone" type="tel" autocomplete="tel" required>
+                </div>
+                <div class="campo-formulario">
+                    <label for="correo-contacto">Correo electrónico (opcional)</label>
+                    <input id="correo-contacto" name="email" type="email" autocomplete="email">
+                </div>
+                <div class="campo-formulario">
+                    <label for="motivo-contacto">Motivo de contacto</label>
+                    <select id="motivo-contacto" name="topic" required>
+                        <option value="" selected disabled>Elegí una opción</option>
+                        <option>Solicitar un turno</option>
+                        <option>Consulta sobre anteojos</option>
+                        <option>Contactología</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+                <div class="campo-formulario campo-formulario-ancho">
+                    <label for="mensaje-contacto">¿Cómo podemos ayudarte?</label>
+                    <textarea id="mensaje-contacto" name="message" rows="4" required></textarea>
+                </div>
+                <button class="boton-enviar-formulario campo-formulario-ancho" type="submit">Continuar por WhatsApp <span aria-hidden="true">↗</span></button>
+            </form>
+        </section>
+
+        <section class="seccion-sucursales" id="locales">
+            <div><p class="texto-guia">Te esperamos</p><h2>Vení a vernos.<br><em>Estamos cerca.</em></h2></div>
+            <div class="sucursales">
+                <article><span class="etiqueta-sucursal">CASA CENTRAL</span><h3>Av. Bicentenario de la Batalla de Salta 936</h3><p>Lun. a vie. 9 a 21 h · Sáb. 9 a 13 h</p><a href="tel:+543874370613">Llamar: 387 437-0613 ↗</a></article>
+                <article><span class="etiqueta-sucursal">SUCURSAL BELGRANO</span><h3>Av. Belgrano 514</h3><p>Lun. a vie. 9 a 21 h · Sáb. 9 a 13 h</p><a href="tel:+543874370612">Llamar: 387 437-0612 ↗</a></article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-sitio"><a class="marca marca-pie" href="#inicio"><span class="simbolo-marca" aria-hidden="true">L</span><span>óptica <strong>laiston</strong></span></a><span>Un mundo para ver · Salta, Argentina</span></footer>
+
+    <div class="fondo-carrito" id="fondo-carrito" hidden></div>
+    <aside class="panel-carrito" id="panel-carrito" role="dialog" aria-modal="true" aria-labelledby="titulo-carrito" aria-hidden="true" inert>
+        <div class="encabezado-carrito"><div><p class="texto-guia">Tu selección</p><h2 id="titulo-carrito">Tu carrito <span id="cantidad-titulo-carrito">(0)</span></h2></div><button class="cerrar-carrito" id="cerrar-carrito" type="button" aria-label="Cerrar carrito">×</button></div>
+        <div class="articulos-carrito" id="articulos-carrito"><p class="carrito-vacio">Todavía no sumaste anteojos.</p></div>
+        <div class="pie-carrito"><div class="total-carrito"><span>Total estimado</span><strong id="total-carrito">$ 0</strong></div><p class="aviso-carrito">Consultá disponibilidad en el local.</p><button class="boton-enviar-pedido" id="enviar-pedido" type="button" disabled>Enviar pedido por WhatsApp</button><button class="vaciar-carrito" id="vaciar-carrito" type="button" disabled>Vaciar carrito</button></div>
+    </aside>
+
+    <dialog class="modal-detalles-producto" id="modal-detalles-producto" aria-labelledby="nombre-detalle-producto">
+        <div class="contenido-modal-producto">
+            <button class="cerrar-modal-producto" id="cerrar-modal-producto" type="button" aria-label="Cerrar detalles del producto">×</button>
+            <div class="imagen-modal-producto"><img id="imagen-detalle-producto" src="" alt=""></div>
+            <div class="informacion-modal-producto">
+                <p class="texto-guia">Detalles del producto</p>
+                <h2 id="nombre-detalle-producto"></h2>
+                <p id="descripcion-detalle-producto"></p>
+                <ul class="lista-caracteristicas-producto" id="caracteristicas-detalle-producto"></ul>
+                <strong class="precio-detalle-producto" id="precio-detalle-producto"></strong>
+                <button class="boton-agregar boton-agregar-modal" id="agregar-detalle-producto" type="button" data-add="">Agregar al carrito <span aria-hidden="true">↗</span></button>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
